@@ -6,17 +6,17 @@
 
 Material didático, códigos, notebooks e bases sintéticas do livro ***Econometria com Python: Proposta de estrutura didática e aplicada***, de **Evandro Ferreira de Avellar**.
 
-A obra busca reunir, em uma abordagem integrada e progressiva, o rigor matemático e estatístico da Econometria clássica com a sua implementação prática e reproduzível em Python[cite: 272].
+A obra busca reunir, em uma abordagem integrada e progressiva, o rigor matemático e estatístico da Econometria clássica com a sua implementação prática e reproduzível em Python.
 
 ---
 
 ## 🎯 Objetivos do projeto
 
-* Apresentar os fundamentos matemáticos e estatísticos da Econometria conectados à interpretação econômica[cite: 272].
-* Implementar métodos econométricos usando ferramentas abertas do ecossistema Python[cite: 272].
-* Utilizar experimentos computacionais e simulações para ilustrar propriedades dos estimadores e violações de hipóteses[cite: 272].
-* Distinguir associação estatística, capacidade preditiva e inferência causal[cite: 272].
-* Adotar boas práticas de pesquisa computacional reproduzível (ambientes virtuais, sementes fixas e caminhos relativos)[cite: 272, 273].
+* Apresentar os fundamentos matemáticos e estatísticos da Econometria conectados à interpretação econômica.
+* Implementar métodos econométricos usando ferramentas abertas do ecossistema Python.
+* Utilizar experimentos computacionais e simulações para ilustrar propriedades dos estimadores e violações de hipóteses.
+* Distinguir associação estatística, capacidade preditiva e inferência causal.
+* Adotar boas práticas de pesquisa computacional reproduzível (ambientes virtuais, sementes fixas e caminhos relativos).
 
 ---
 
